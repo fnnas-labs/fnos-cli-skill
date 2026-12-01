@@ -1,6 +1,6 @@
 Third-party notices for fnOS CLI
-Cargo.lock SHA256: 937736f274a565289cad8807bc44a0a81b5774941d88346820e5bb2fc350dd41
-Cargo.toml SHA256: 53056449d6919018f56f72bd56dd1056499a007fbb45d3da159b5948fa98488c
+Cargo.lock SHA256: bcd5e12ce2aed215d77136a763207cb8068c874b1709f376d9d4098de6df42e1
+Cargo.toml SHA256: aabe36aa67df166e7c8af580cf5de2859c69a6747bd9f0f7895b7e7a2a5e63fb
 Rust toolchain: rustc 1.97.0 (2d8144b78 2026-07-07)
 Zig toolchain: 0.15.2
 
