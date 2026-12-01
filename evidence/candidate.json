@@ -6,44 +6,44 @@
   "skillName": "fnos-cli",
   "locale": "zh-CN",
   "repository": "fnnas-labs/fnos-cli-skill",
-  "version": "0.6.2",
-  "sourceCommit": "ca15514d681ad83fcb98726cbe3c88ed3a5551fe",
-  "sourceSha256": "6a88bdc40ee03375bd138be676f0a2bc347c910461a0be7d3b21b25f52d86ee7",
-  "sourceTag": "v0.6.2",
+  "version": "0.7.0",
+  "sourceCommit": "998e0dfd0c93515e36b0ff0d8647b9c51fd67ba7",
+  "sourceSha256": "9550b92c47b9528f556e8be9eb6039250770dbfa3a548450e1940d86e5c9f0b0",
+  "sourceTag": "v0.7.0",
   "mode": "tagged",
   "publication": "not published; downstream acceptance and publication gates still required",
   "assets": [
     {
-      "name": "fnnas-labs-fnos-cli-0.6.2.tgz",
-      "sha256": "19f28e0b42e399e9c790f9c8c3ad904fbac4be6c283d51c37e1c3f9713da7f66"
+      "name": "fnnas-labs-fnos-cli-0.7.0.tgz",
+      "sha256": "10bc8e8b10bec73e08ceb60ba4cbfda3942f59c8aeb01afe5c779af7c756a2d3"
     },
     {
       "name": "fnos-skill.zip",
-      "sha256": "62a2c66b3d8ebf216687db96d92047e40b1fddb63924ddfa60854b674fbbbec5"
+      "sha256": "92250b8c361479b37f0a99b4cab63d88a813674b0e3c10ac371fd45e5f3df10f"
     },
     {
-      "name": "fnos-cli-0.6.2-darwin-arm64.gz",
-      "sha256": "27d34ccaa362af76b7166a7c65f6c9267540c3efac67835158f8ceb382649122"
+      "name": "fnos-cli-0.7.0-darwin-arm64.gz",
+      "sha256": "5538d4ad5d60c898ceaa041bdfaf26f4baf349d5c11dc7326abb4c164f5e7b3c"
     },
     {
-      "name": "fnos-cli-0.6.2-darwin-x64.gz",
-      "sha256": "9b83a262197e258c6aaf943a24ec22b3352a82187d99e401d2c99aaa219efbea"
+      "name": "fnos-cli-0.7.0-darwin-x64.gz",
+      "sha256": "b3134ce2cb002d2f952c2af86f088fa23fc33801d381526ffbcb2f58f85955bc"
     },
     {
-      "name": "fnos-cli-0.6.2-linux-arm64.gz",
-      "sha256": "db7d7a1ecac51bf1213b1b3a7eee77e14b5d16604ace00f83ba6587dad649ebc"
+      "name": "fnos-cli-0.7.0-linux-arm64.gz",
+      "sha256": "2d4012c46db074cce0f12470390b26011584c223e310195eb983fdd078306108"
     },
     {
-      "name": "fnos-cli-0.6.2-linux-x64.gz",
-      "sha256": "f3233408662bf667355135771ce0d6db856ef334f16c5a552a53970976ffdc79"
+      "name": "fnos-cli-0.7.0-linux-x64.gz",
+      "sha256": "cc5cc62e49a4218ae4a13a07c988fdfa19aedafc3203af310cbaace8982b1902"
     },
     {
-      "name": "fnos-cli-0.6.2-windows-arm64.gz",
-      "sha256": "24215e61122c87311acb7d6775e76b9fa0d7063d8fa066665b4d3dec79233763"
+      "name": "fnos-cli-0.7.0-windows-arm64.gz",
+      "sha256": "fef088d7b33c221e127ca8b65a4d08028f0fa4202d75630a4f10224aa19d5f22"
     },
     {
-      "name": "fnos-cli-0.6.2-windows-x64.gz",
-      "sha256": "73effb7c079a1c0cb11d452035113eb0b5d55c8ea55c06d757bcbd81808be3cb"
+      "name": "fnos-cli-0.7.0-windows-x64.gz",
+      "sha256": "c73f7cc15ee2483e9b18b0f7dc2552d5f816f7a5430696cc346a2504371d8dc2"
     }
   ],
   "publicFiles": [
@@ -57,7 +57,7 @@
     },
     {
       "name": "THIRD_PARTY_NOTICES.txt",
-      "sha256": "11d17818a32f1c6f6d83af6097b9d4044fb05e3a326016f0b74ac4a9f3f0c030"
+      "sha256": "be2a9a242d3391a8e7b1410886e56816e45dcb73bd9a9fbe738e64b726f26bf0"
     },
     {
       "name": "skills/fnos-cli/LICENSE",
@@ -65,7 +65,7 @@
     },
     {
       "name": "skills/fnos-cli/SKILL.md",
-      "sha256": "23337dd513a0bdada303bb6065af3b1b5fd811af30da3911678ab31d60547f2a"
+      "sha256": "9e7a44bb4dc160fd84d3e3117678e6ba61788319ae32d5e897eba8e2bcfccb2e"
     },
     {
       "name": "skills/fnos-cli/entries/trim-app.md",
@@ -101,7 +101,7 @@
     },
     {
       "name": "skills/fnos-cli/entries/trim-photos.md",
-      "sha256": "26993da89b76a026b5d111f57b7ffbe55acbd7a7398efdac623a1269d3a8ef95"
+      "sha256": "5e4674a10b81674d53aa4de24aaee14d797573f96c06d7ffc0a108dd76bbb87c"
     },
     {
       "name": "skills/fnos-cli/entries/trim-shared.md",
@@ -161,7 +161,7 @@
     },
     {
       "name": "skills/fnos-cli/reference/photos.md",
-      "sha256": "3aba03ae5451ecc1acc3a86c63d43083d02a0eb1fb393f806983cbefe767883d"
+      "sha256": "1ebadae5b8588571c64f5057bb6b540aff2ec729f286bef853423b8b9c24963a"
     },
     {
       "name": "skills/fnos-cli/reference/power.md",
@@ -197,7 +197,7 @@
     },
     {
       "name": "skills/fnos-cli/reference/workflows/photos-routing.md",
-      "sha256": "455bc6922b43ac99d5837e498c683ac75153d80ccab7858168244494853c9213"
+      "sha256": "e68763937b2f1529311b878463288e82b08ff85acfc4c70ef8d6ed3a69993436"
     },
     {
       "name": "skills/fnos-cli/reference/workflows/storage-dangerous-ops.md",
@@ -205,7 +205,7 @@
     },
     {
       "name": "skills/fnos-cli/runtime-manifest.json",
-      "sha256": "bb5a171b24d3a7e69ec8144c0f2733222f737168e7999a76dc3fe4683b6cc707"
+      "sha256": "a4273afc61cff7e7348bc2452d90ede4416ce029c02ae45daf149a32c3718f9b"
     },
     {
       "name": "skills/fnos-cli/runtime-setup.md",
@@ -213,7 +213,7 @@
     },
     {
       "name": "skills/fnos-cli/scripts/fnos-cli",
-      "sha256": "a6645dc99402f25db30860ed9811ee5b04883c9b0dbfd04a183691c55d6aeda6"
+      "sha256": "31e55f351a0f9cb51f01811139dfc37119cc148ea66c9959dddf656341ace80a"
     },
     {
       "name": "skills/fnos-cli/scripts/fnos-cli.cmd",
@@ -221,8 +221,8 @@
     },
     {
       "name": "skills/fnos-cli/scripts/fnos-cli.ps1",
-      "sha256": "a07de6dc115a8289cfad130ec2d4fc6d9fcb8561ce5b0abb780c2c914d28a8ee"
+      "sha256": "25d6d08d35df729ec127f456454b7567dc2a85147dc7c20a0b16a47867632b38"
     }
   ],
-  "reportSha256": "4147172e70488d04f2a124282a90d9121aabe0fd01d37c0dcd2d5d0a46875ba3"
+  "reportSha256": "1c3823094a541f01aabe67a1e656ccb7c661f17137380d515fa2b9b17b92f758"
 }
