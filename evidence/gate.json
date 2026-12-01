@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "kind": "three-os-installed-cli",
+  "result": "PASS",
+  "variant": "fnos",
+  "candidate": {
+    "sha256": "e4c1fad981681421af05d51b1416470101d076d2cf5e560741d22cdfed91c493",
+    "variant": "fnos",
+    "packageName": "@fnnas-labs/fnos-cli",
+    "commandName": "fnos-cli",
+    "skillName": "fnos-cli",
+    "locale": "zh-CN",
+    "repository": "fnnas-labs/fnos-cli-skill",
+    "version": "0.7.0",
+    "sourceCommit": "998e0dfd0c93515e36b0ff0d8647b9c51fd67ba7",
+    "sourceSha256": "9550b92c47b9528f556e8be9eb6039250770dbfa3a548450e1940d86e5c9f0b0",
+    "mode": "tagged",
+    "sourceTag": "v0.7.0",
+    "assets": [
+      {
+        "name": "fnnas-labs-fnos-cli-0.7.0.tgz",
+        "sha256": "10bc8e8b10bec73e08ceb60ba4cbfda3942f59c8aeb01afe5c779af7c756a2d3"
+      },
+      {
+        "name": "fnos-skill.zip",
+        "sha256": "92250b8c361479b37f0a99b4cab63d88a813674b0e3c10ac371fd45e5f3df10f"
+      },
+      {
+        "name": "fnos-cli-0.7.0-darwin-arm64.gz",
+        "sha256": "5538d4ad5d60c898ceaa041bdfaf26f4baf349d5c11dc7326abb4c164f5e7b3c"
+      },
+      {
+        "name": "fnos-cli-0.7.0-darwin-x64.gz",
+        "sha256": "b3134ce2cb002d2f952c2af86f088fa23fc33801d381526ffbcb2f58f85955bc"
+      },
+      {
+        "name": "fnos-cli-0.7.0-linux-arm64.gz",
+        "sha256": "2d4012c46db074cce0f12470390b26011584c223e310195eb983fdd078306108"
+      },
+      {
+        "name": "fnos-cli-0.7.0-linux-x64.gz",
+        "sha256": "cc5cc62e49a4218ae4a13a07c988fdfa19aedafc3203af310cbaace8982b1902"
+      },
+      {
+        "name": "fnos-cli-0.7.0-windows-arm64.gz",
+        "sha256": "fef088d7b33c221e127ca8b65a4d08028f0fa4202d75630a4f10224aa19d5f22"
+      },
+      {
+        "name": "fnos-cli-0.7.0-windows-x64.gz",
+        "sha256": "c73f7cc15ee2483e9b18b0f7dc2552d5f816f7a5430696cc346a2504371d8dc2"
+      }
+    ]
+  },
+  "reports": [
+    {
+      "name": "darwin.json",
+      "sha256": "ca339c07ddd2dc1984b8ae7d25edc24af0180b4c40cd0ef6eb67740bc90a7d23",
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "name": "linux.json",
+      "sha256": "a97c0b19d7f23bc74e16a5b4fa5d8de934d74e4bc0eef29183c3a53e23e0340a",
+      "platform": "linux",
+      "arch": "x64"
+    },
+    {
+      "name": "win32.json",
+      "sha256": "43b816af124434e3f69653c455cf0e564d0e40fc21480e9b0e939426f303e608",
+      "platform": "win32",
+      "arch": "x64"
+    }
+  ]
+}
