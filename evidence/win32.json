@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "kind": "installed-cli-smoke",
+  "result": "PASS",
+  "checkedAt": "2026-12-14T10:16:10.606Z",
+  "candidate": {
+    "sha256": "e0fb3f7883a6927c4357843fbcdec7a123799600a9dd7d322f3f646b59f810e2",
+    "variant": "fnos",
+    "packageName": "@fnnas-labs/fnos-cli",
+    "commandName": "fnos-cli",
+    "skillName": "fnos-cli",
+    "locale": "zh-CN",
+    "repository": "fnnas-labs/fnos-cli-skill",
+    "version": "0.8.0",
+    "sourceCommit": "a725de5bb3151a51a43c2398c4b3b1c38266417f",
+    "sourceSha256": "3816ac519d086284228d4d9175834425f48b8a8c6e3058d982a5d68718b8e04b",
+    "mode": "tagged",
+    "sourceTag": "v0.8.0",
+    "assets": [
+      {
+        "name": "fnnas-labs-fnos-cli-0.8.0.tgz",
+        "sha256": "f0b01ff478fa0d217d70a3ce05129b22734013157ffa0bbc09554075897f1b01"
+      },
+      {
+        "name": "fnos-skill.zip",
+        "sha256": "3c79b46a141302db3492cdd01f4b5b4f4ffafae4b7200a27dcf7cde54dbcb0e1"
+      },
+      {
+        "name": "fnos-cli-0.8.0-darwin-arm64.gz",
+        "sha256": "60b34a7b1b9d3135122e08cb15f1ba9ea9348014187c7b0773f52269e86d2b3c"
+      },
+      {
+        "name": "fnos-cli-0.8.0-darwin-x64.gz",
+        "sha256": "f0e078669d71ec9790301fc78ea0bfda97a583347992f92cb97d1a634a7884b5"
+      },
+      {
+        "name": "fnos-cli-0.8.0-linux-arm64.gz",
+        "sha256": "a5df8b2b7193004990c13f98290d974d41346efc9ccb33f2cdd49bb8a0daf784"
+      },
+      {
+        "name": "fnos-cli-0.8.0-linux-x64.gz",
+        "sha256": "777dad2591d88946176ae330337c8205f2b509b1eba0d8f568931855d4d9ea44"
+      },
+      {
+        "name": "fnos-cli-0.8.0-windows-arm64.gz",
+        "sha256": "5e3904c606a37f8e349431b6432686f1dfa350a5ff368b0d4891da40b2334ed0"
+      },
+      {
+        "name": "fnos-cli-0.8.0-windows-x64.gz",
+        "sha256": "2a16522ed2efc24c617f495b9de03b73e8005cfcd40ecacd62c65ebb77517145"
+      }
+    ]
+  },
+  "environment": {
+    "platform": "win32",
+    "arch": "x64",
+    "machine": "x86_64",
+    "release": "10.0.26300",
+    "node": "v24.21.0",
+    "npm": "11.19.0",
+    "tools": {
+      "node": "C:\\nvm4w\\nodejs\\node.exe",
+      "npm": "C:\\nvm4w\\nodejs\\npm.cmd",
+      "unzip": "C:\\Program Files\\Git\\usr\\bin\\unzip.exe"
+    }
+  },
+  "ci": {
+    "pipelineId": "16978",
+    "jobId": "53002",
+    "runnerId": "42",
+    "runnerArchitecture": "windows/amd64",
+    "commit": "a725de5bb3151a51a43c2398c4b3b1c38266417f"
+  },
+  "publicSkill": {
+    "tool": "skills@1.7.2",
+    "filesCompared": 41,
+    "result": "PASS",
+    "execution": "passed: independent launcher cold download and hot cache without Node/npm on PATH"
+  },
+  "checks": [
+    "installed-shim-version",
+    "installed-shim-help",
+    "installed-skill",
+    "product-boundary",
+    "native-version-source",
+    "public-skill-installer",
+    "cold-host-download",
+    "hot-cache-reuse",
+    "standalone-skill-runtime",
+    "public-skill-runtime"
+  ],
+  "notVerified": [
+    "NAS/device operations",
+    "OAuth authorization",
+    "npm registry installation",
+    "live GitHub/npm binary mirror availability",
+    "other CPU architectures"
+  ]
+}

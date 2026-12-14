@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "variant": "fnos",
+  "packageName": "@fnnas-labs/fnos-cli",
+  "commandName": "fnos-cli",
+  "repository": "fnnas-labs/fnos-cli-skill",
+  "version": "0.8.0",
+  "tag": "v0.8.0",
+  "sourceCommit": "a725de5bb3151a51a43c2398c4b3b1c38266417f",
+  "evidenceSha256": {
+    "candidate.json": "e0fb3f7883a6927c4357843fbcdec7a123799600a9dd7d322f3f646b59f810e2",
+    "gate.json": "e140866afe60a5d3982ccf7f8fbd984c3eb8c6f8c37efe79fa20a8a5bb609f92",
+    "darwin.json": "0948d6d48daf0afb9518f0be40600c54d05c3d58ddd04a987ec706fe3d8047fd",
+    "linux.json": "a484a320a986d9ece4d38676d27e9233d355f75b256deb29c0b3e092326e0fdd",
+    "win32.json": "5ad7d5bec2142164eb66aba5ad3491ce48c51bd40d799949e3cab3be8d7fd241"
+  },
+  "bridgeManifestSha256": "7933efe0f9dee76a63c1285e817b8615652de7671e8a78100e1d1e8d1f447542",
+  "assets": [
+    {
+      "name": "fnnas-labs-fnos-cli-0.8.0.tgz",
+      "sha256": "f0b01ff478fa0d217d70a3ce05129b22734013157ffa0bbc09554075897f1b01"
+    },
+    {
+      "name": "fnos-skill.zip",
+      "sha256": "3c79b46a141302db3492cdd01f4b5b4f4ffafae4b7200a27dcf7cde54dbcb0e1"
+    },
+    {
+      "name": "fnos-cli-0.8.0-darwin-arm64.gz",
+      "sha256": "60b34a7b1b9d3135122e08cb15f1ba9ea9348014187c7b0773f52269e86d2b3c"
+    },
+    {
+      "name": "fnos-cli-0.8.0-darwin-x64.gz",
+      "sha256": "f0e078669d71ec9790301fc78ea0bfda97a583347992f92cb97d1a634a7884b5"
+    },
+    {
+      "name": "fnos-cli-0.8.0-linux-arm64.gz",
+      "sha256": "a5df8b2b7193004990c13f98290d974d41346efc9ccb33f2cdd49bb8a0daf784"
+    },
+    {
+      "name": "fnos-cli-0.8.0-linux-x64.gz",
+      "sha256": "777dad2591d88946176ae330337c8205f2b509b1eba0d8f568931855d4d9ea44"
+    },
+    {
+      "name": "fnos-cli-0.8.0-windows-arm64.gz",
+      "sha256": "5e3904c606a37f8e349431b6432686f1dfa350a5ff368b0d4891da40b2334ed0"
+    },
+    {
+      "name": "fnos-cli-0.8.0-windows-x64.gz",
+      "sha256": "2a16522ed2efc24c617f495b9de03b73e8005cfcd40ecacd62c65ebb77517145"
+    }
+  ]
+}
