@@ -30,7 +30,7 @@ Agent 默认使用两段式授权，用户不必运行终端：
 
 首次发起授权时，Agent 只需通过 `--agent-name` 传入当前工具的简短名称，例如 Codex 用 `codex`、Claude 用 `claude`。名称为 1–32 个 ASCII 字母、数字或连字符，首字符须为字母或数字；CLI 自动转为小写。无法确认 Agent 身份时，先向用户确认名称。
 
-CLI 在 macOS、Linux 和 Windows 上通过系统接口读取实际执行环境的主机名，保留其大小写，拼成 `{本机名}-{agent 名}`，例如 `macbook-codex`。无需 Agent 读取或猜测主机名，也不依赖 shell 命令或主机名环境变量。SSH/容器中使用该执行环境的主机名。本机名最多保留前 20 个字符（Unicode 标量值，非字节），Agent 后缀完整保留；例如 `abcdefghijklmnopqrstuv` 与 `codex` 组合为 `abcdefghijklmnopqrst-codex`。
+CLI 在 macOS、Linux 和 Windows 上通过系统接口读取实际执行环境的主机名，保留其大小写，拼成 `{本机名}-{agent 名}`，例如 `macbook-codex`。无需 Agent 读取或猜测主机名，也不依赖 shell 命令或主机名环境变量。SSH/容器中使用该执行环境的主机名。主机名去除首尾空白及末尾的 `.local`（大小写不敏感），其他域名后缀保留；例如 `macbook.local` 与 `codex` 组合为 `macbook-codex`。完整名称在 128 UTF-8 字节内时保留全部主机名；超出时按 UTF-8 字符边界缩短主机名，生成 `{主机名前缀}-{8 位短哈希}-{agent 名}`，总长不超过 128 字节且 Agent 后缀完整保留。短哈希来自去除首尾空白后的原始主机名，用于降低超长主机名缩短后重名的概率。
 
 名称会展示在 NAS 授权管理中，并保存在当前 profile 的待授权记录；`login --code` 自动复用，无需再次提供名称。`--agent-name` 不能与 `--device-name`、`--code` 或 `--refresh` 同用。系统主机名读取失败时，可由用户指定完整的 `--device-name`（非空、无控制字符、输入最多 128 UTF-8 字节；CLI 去除首尾空白）。手动登录省略两种参数时默认为 `fnos-cli`；新名称用于本次授权，不主动重命名历史授权。
 
