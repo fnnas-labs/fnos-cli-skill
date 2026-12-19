@@ -16,7 +16,9 @@ npx skills add fnnas-labs/fnos-cli-skill --skill fnos-cli -g
 
 首次执行自动下载本机所需的一份固定版本 CLI；提示写入 stderr，成功后复用当前用户缓存。独立执行无需 Node/npm 或全局 CLI。macOS/Linux 需要系统的 curl、gzip、SHA-256 工具（sha256sum 或 shasum）及常用 shell 工具。下载失败、缓存损坏或镜像配置请读[首次运行指南](skills/fnos-cli/runtime-setup.md)，按其中步骤恢复后重试原命令。更新 Skill 是显式操作，已有入口不自动升级。
 
-Windows 可在 PowerShell 5.1 或 7 中调用 `scripts/fnos-cli.ps1`；`.cmd` 入口使用系统 Windows PowerShell。按当前 shell 规则传递参数，PowerShell 的 JSON 参数建议用单引号。Windows 使用系统 .NET 下载和解压，不需要 Unix 工具；缺少 PowerShell 或执行策略阻止启动时先处理本机环境，再重试原入口。
+Windows PowerShell 5.1 或 7 请调用 `scripts/fnos-cli.cmd`。它使用系统 Windows PowerShell 并自带执行策略参数，避免直接运行 `.ps1` 时被默认策略拒绝。按当前 shell 规则传递参数，PowerShell 的 JSON 参数建议用单引号。
+
+Git Bash / MSYS2 也必须调用 `scripts/fnos-cli.cmd`。调用前设置 `export MSYS_NO_PATHCONV=1`，也可以设置 `export MSYS2_ARG_CONV_EXCL='*'`。否则 `/vol{n}/...` 会被改写为 Git 安装目录下的 Windows 路径，CLI 会报告 `Unsupported path`。Windows 使用系统 .NET 下载和解压，不需要 Unix 工具。
 
 ## 授权与使用
 

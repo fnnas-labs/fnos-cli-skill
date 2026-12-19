@@ -43,6 +43,7 @@ access/refresh token 和 PKCE verifier 留在 CLI 的存储中，不读取或发
 若设备启用安全访问码，token 兑换响应的 `x_access_code` 也由 CLI 保存在同一 profile 的受控 session 中；
 Agent 不接收、不复述此值。该响应值已编码，CLI 会原样用作请求头，不再编码。CLI 对后续受保护 HTTP 请求自动附加 `X-Access-Code` 与
 `X-Access-Source: app`，不发送 `x-device-id`。浏览器中的访问码页面仍由用户自行完成。
+访问码设备需要 fnOS **1.2.1100 或更高版本**。1.2.0800 的 token 接口不会下发 `x_access_code`，仅升级 CLI 无法补出服务端生成的访问码。
 
 授权 URL 包含 PKCE challenge、client、scope 和 device 参数，不包含 `redirect_uri`，不要自行
 改写。每个 profile 只保留一个 pending verifier；等待 code 期间不要再次生成链接，否则会覆盖
