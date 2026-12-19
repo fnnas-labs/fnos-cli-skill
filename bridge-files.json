@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.8.2",
+  "version": "0.9.0",
   "files": [
     {
       "path": ".gitignore",
@@ -24,7 +24,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "4636259a93ce046356e484c9d330b905d5e064c486bd1066662644c04ffa01cf"
+      "sha256": "75970ee8f72e4a5aab072d255267dc0ee305d86ba1d973bf026d354651f197a6"
     },
     {
       "path": "README.md",
@@ -96,7 +96,7 @@
     },
     {
       "path": "skills/fnos-cli/reference/app-center.md",
-      "sha256": "8426b54eda1c17b8715912ce062f649be327529bae7a68c454a06fbc786cd178"
+      "sha256": "bbd76d25ff00cd52434c67c61a7086715f8537622323faefcc9f4c56ec30ad5a"
     },
     {
       "path": "skills/fnos-cli/reference/baidu-netdisk.md",
@@ -124,7 +124,7 @@
     },
     {
       "path": "skills/fnos-cli/reference/oauth.md",
-      "sha256": "e8ef8d3e8d84ff9e020a0ae6904aaf3cc9c39984ad42f8cc256afc8eca9a5027"
+      "sha256": "4aefb6b21ce72c3ad2a8c97b47e8712eedd77cd86bb2734890675c858cfefbaf"
     },
     {
       "path": "skills/fnos-cli/reference/photos.md",
@@ -172,7 +172,7 @@
     },
     {
       "path": "skills/fnos-cli/runtime-manifest.json",
-      "sha256": "379a9d50cd9af5af2627c914558201a45a5c7209c1d67d59d0ceee7877aa7e20"
+      "sha256": "a565cacf42855cbe447edf1ace9622fe2317b0786c0911358add2370d4f378d4"
     },
     {
       "path": "skills/fnos-cli/runtime-setup.md",
@@ -180,7 +180,7 @@
     },
     {
       "path": "skills/fnos-cli/scripts/fnos-cli",
-      "sha256": "a81d335222d7d5d2369a40638b6c445fb436c4db11ee6a5b7058455cee1df058"
+      "sha256": "6ae3670beee2233bf11015f4e107527c6d5ea56fa05beed0e4a1f0e7c61575a0"
     },
     {
       "path": "skills/fnos-cli/scripts/fnos-cli.cmd",
@@ -188,15 +188,15 @@
     },
     {
       "path": "skills/fnos-cli/scripts/fnos-cli.ps1",
-      "sha256": "0d9cff3c47ab26c51ebea24d1b39dfe8724201b1a3a10c681bb65383df4fb66d"
+      "sha256": "02b797f2a2aab5fff2a2b15c79e24fa53f001bbcb31b44081ef1375adcc331e7"
     },
     {
       "path": "skills/fnos-cli/SKILL.md",
-      "sha256": "f7c9f4108843d7e4123940fc41d8c5512c3162fcfe2c1a419ae20203fd83b53c"
+      "sha256": "6f961d64201cfdc019690c261b16c698ec3db63d53d1490a1d3a9b95b2aead0f"
     },
     {
       "path": "THIRD_PARTY_NOTICES.txt",
-      "sha256": "ffee6413e73bf7f5466cf34a60ae1833eec43f2d48c30c38154fc10ac3ae11f0"
+      "sha256": "7d84ae072229b5e76dca2511c50d4e03c7e5749a89e6bf961139a82bb50c590a"
     }
   ]
 }
